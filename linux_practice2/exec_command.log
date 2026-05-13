@@ -1,0 +1,134 @@
+    1  pwd
+    2  ls
+    3  ll
+    4  ls
+    5  ls /usr
+    6  pwd
+    7  cd /root/
+    8  pwd
+    9  cd usr
+   10  cd /usr/
+   11  cd /home/
+   12  ls
+   13  mkdir test1
+   14  ls
+   15  cd /home/
+   16  mkdir test2/test3
+   17  mkdir -p test2/test3
+   18  ls test2
+   19  ls
+   20  touch test1/index.php
+   21  ls
+   22  ls test1/
+   23  cd /home/test1 && ls
+   24  cp index.php copy.php
+   25  ls
+   26  cd ..
+   27  cp -r test1 test4
+   28  ls
+   29  ls test4
+   30  mv test2/test3 test3
+   31  ls
+   32  mv test4 test1_copy
+   33  ls
+   34  rm test1/copy.php 
+   35  ls test1
+   36  rm -r test3
+   37  ks
+   38  ls
+   39  rm test1_copy/*.php
+   40  ls test1_copy/
+   41  echo '# Hello World' > README.md
+   42  cat README.md 
+   43  echo '# Server Lesson' > README.md
+   44  cat README.md 
+   45  echo 'Linux Practice' >> README.md
+   46  cat README.md 
+   47  echo '-----------------' >> README.md
+   48  cat README.md 
+   49  vi README.md 
+   50  vim README.md 
+   51  apt update -y && apt install -y vim
+   52  vi README.md 
+   53  docker stop debian
+   54  pwd
+   55  cd /root
+   56  pwd
+   57  mkdir server_lesson && cd server_lesson
+   58  apt update -y && apt install -y git
+   59  git version
+   60  git init
+   61  git status
+   62  touch first.txt
+   63  git status
+   64  ls
+   65  mkdir linux_practice1
+   66  mkdir linux_practice1/public
+   67  touch linux_practice1/public/index.php
+   68  cd linux_practice1/
+   69  cp public/index.php public/index_bk.php 
+   70  ls public/
+   71  cp -r public tmp
+   72  ls
+   73  ls tmp/
+   74  rm tmp/index_bk.php 
+   75  ls
+   76  ls tmp/
+   77  cd ..
+   78  touch README.md
+   79  vi README.md 
+   80  vi README.md 
+   81  vi README.md 
+   82  vi ~/.vimrc
+   83  source ~/.vimrc
+   84  vi README.md 
+   85  vi README.md 
+   86  git status
+   87  git add .
+   88  git commit -m 'practice1 fin'
+   89  git config --global user.email "kai.saxophone@gmail.com"
+   90  git config --global user.name "KaiSaxophone"
+   91  git commit -m 'practice1 fin'
+   92  mkdir linux_practice2
+   93  mkdir linux_practice2/documents
+   94  touch linux_practice2/documents/gizumo{01..50}.md
+   95  ls linux_practice2/documents/
+   96  mkdir linux_practice2/trash
+   97  cd linux_practice2
+   98  mv documents/gizumo{20..40}.md trash/
+   99  ls documents/
+  100  ls trash/
+  101  touch .gitignore
+  102  vi .gitignore 
+  103  git status
+  104  vi .gitignore 
+  105  cd trash/
+  106  git status
+  107  cd ../../
+  108  git status
+  109  git diff
+  110  cd linux_practice2/documents/
+  111  ls
+  112  cd ../trash/
+  113  ls
+  114  git diff
+  115  cd //
+  116  pwd
+  117  cd root/
+  118  cd server_lesson/
+  119  git ls-files | sed -e '/^[^\/]*$/d' -e 's/\/[^\/]*$//g' | sort | uniq
+  120  git add .
+  121  git status
+  122  cd
+  123  cd root
+  124  ls
+  125  pwd
+  126  cd server_lesson/
+  127  git restore --staged
+  128  git restore --staged .
+  129  git status
+  130  vi linux_practice2/.gitignore 
+  131  ls linux_practice2/
+  132  git add .
+  133  git status
+  134  history 300 > linux_practice2/exec_command.log
